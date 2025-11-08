@@ -1,0 +1,203 @@
+Início do Log de Treinamento de Modelos (Resultados Incrementais)
+
+Proporção de Classes no Conjunto de Treinamento:
+  academic (0): 11674 (33.41%)
+  government (1): 15026 (43.00%)
+  private (2): 8242 (23.59%)
+Total de amostras de treinamento: 34942
+
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Fold 1 - 2025-11-07 11:46:46.091745
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.5925
+Fold F1 (weighted): 0.5952
+==================================================
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Fold 2 - 2025-11-07 13:33:31.229285
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.5789
+Fold F1 (weighted): 0.5820
+==================================================
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Fold 3 - 2025-11-07 15:15:38.154589
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.5856
+Fold F1 (weighted): 0.5884
+==================================================
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Fold 4 - 2025-11-07 16:54:48.276123
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.5913
+Fold F1 (weighted): 0.5941
+==================================================
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Fold 5 - 2025-11-07 18:34:10.248718
+Train count: Counter({1: 12020, 0: 9340, 2: 6594})
+Fold Accuracy: 0.5890
+Fold F1 (weighted): 0.5928
+==================================================
+
+
+==================================================
+[EMBEDDING][LogisticRegression] Resultado Final - 2025-11-07 20:34:37.610479
+Média CV Accuracy: 0.5875
+Média CV F1 (weighted): 0.5905
+Holdout Accuracy: 0.5936
+Holdout F1 (weighted): 0.5967
+Classificação (holdout):
+              precision    recall  f1-score   support
+
+    academic       0.60      0.57      0.58      2919
+  government       0.69      0.58      0.63      3756
+     private       0.48      0.65      0.55      2061
+
+    accuracy                           0.59      8736
+   macro avg       0.59      0.60      0.59      8736
+weighted avg       0.61      0.59      0.60      8736
+
+Matriz de Confusão:
+[[1655  630  634]
+ [ 741 2192  823]
+ [ 383  339 1339]]
+Modelo salvo em: src/models\emb_logisticregression_bertimbau.pkl
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Fold 1 - 2025-11-07 22:17:11.444164
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.5988
+Fold F1 (weighted): 0.6023
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Fold 2 - 2025-11-07 23:59:51.664079
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.5962
+Fold F1 (weighted): 0.5994
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Fold 3 - 2025-11-08 01:42:51.017478
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.6007
+Fold F1 (weighted): 0.6040
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Fold 4 - 2025-11-08 03:25:29.316272
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.6088
+Fold F1 (weighted): 0.6121
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Fold 5 - 2025-11-08 05:08:51.426313
+Train count: Counter({1: 12020, 0: 9340, 2: 6594})
+Fold Accuracy: 0.6068
+Fold F1 (weighted): 0.6105
+==================================================
+
+
+==================================================
+[EMBEDDING][SVC] Resultado Final - 2025-11-08 07:21:32.594788
+Média CV Accuracy: 0.6023
+Média CV F1 (weighted): 0.6057
+Holdout Accuracy: 0.6003
+Holdout F1 (weighted): 0.6042
+Classificação (holdout):
+              precision    recall  f1-score   support
+
+    academic       0.61      0.57      0.59      2919
+  government       0.72      0.58      0.64      3756
+     private       0.47      0.69      0.56      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.60      0.61      0.60      8736
+weighted avg       0.63      0.60      0.60      8736
+
+Matriz de Confusão:
+[[1672  560  687]
+ [ 689 2160  907]
+ [ 372  277 1412]]
+Modelo salvo em: src/models\emb_svc_bertimbau.pkl
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Fold 1 - 2025-11-08 08:56:48.099936
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.6207
+Fold F1 (weighted): 0.6143
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Fold 2 - 2025-11-08 10:32:15.651152
+Train count: Counter({1: 12021, 0: 9339, 2: 6593})
+Fold Accuracy: 0.6151
+Fold F1 (weighted): 0.6095
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Fold 3 - 2025-11-08 12:07:40.306372
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.6332
+Fold F1 (weighted): 0.6273
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Fold 4 - 2025-11-08 13:43:16.509308
+Train count: Counter({1: 12021, 0: 9339, 2: 6594})
+Fold Accuracy: 0.6292
+Fold F1 (weighted): 0.6219
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Fold 5 - 2025-11-08 15:18:31.027446
+Train count: Counter({1: 12020, 0: 9340, 2: 6594})
+Fold Accuracy: 0.6289
+Fold F1 (weighted): 0.6236
+==================================================
+
+
+==================================================
+[EMBEDDING][RandomForest] Resultado Final - 2025-11-08 17:17:36.207317
+Média CV Accuracy: 0.6254
+Média CV F1 (weighted): 0.6193
+Holdout Accuracy: 0.6331
+Holdout F1 (weighted): 0.6279
+Classificação (holdout):
+              precision    recall  f1-score   support
+
+    academic       0.65      0.59      0.61      2919
+  government       0.64      0.76      0.69      3756
+     private       0.59      0.47      0.53      2061
+
+    accuracy                           0.63      8736
+   macro avg       0.63      0.61      0.61      8736
+weighted avg       0.63      0.63      0.63      8736
+
+Matriz de Confusão:
+[[1711  909  299]
+ [ 543 2843  370]
+ [ 396  688  977]]
+Modelo salvo em: src/models\emb_randomforest_bertimbau.pkl
+==================================================

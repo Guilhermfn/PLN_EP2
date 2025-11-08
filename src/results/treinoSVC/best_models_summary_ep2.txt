@@ -1,0 +1,26 @@
+Sumário das Melhores Arquiteturas por Modelo
+
+
+
+==================================================
+Pipeline: EMBEDDING + LogisticRegression
+Holdout Accuracy: 0.5936
+Holdout F1 weighted: 0.5967
+Modelo salvo em: src/models\emb_logisticregression_bertimbau.pkl
+==================================================
+
+
+==================================================
+Pipeline: EMBEDDING + SVC
+Holdout Accuracy: 0.6003
+Holdout F1 weighted: 0.6042
+Modelo salvo em: src/models\emb_svc_bertimbau.pkl
+==================================================
+
+
+==================================================
+Pipeline: EMBEDDING + RandomForest
+Holdout Accuracy: 0.6331
+Holdout F1 weighted: 0.6279
+Modelo salvo em: src/models\emb_randomforest_bertimbau.pkl
+==================================================

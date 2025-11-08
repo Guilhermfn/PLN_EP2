@@ -1,0 +1,23 @@
+# core
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+unidecode
+emoji
+
+# transformers + HF utils
+transformers
+accelerate
+huggingface-hub
+sentencepiece
+
+# torch (cpu by default) - if you want GPU install per PyTorch site
+torch
+
+# optional / useful
+spacy
+tf-keras           # compat shim if you have Keras 3 installed (evita erro em transformers)
+imbalanced-learn   # opcional, caso volte a usar SMOTE
+matplotlib         # opcional (plots)

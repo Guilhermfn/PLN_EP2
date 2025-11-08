@@ -1,0 +1,1965 @@
+Início do Log de Treinamento de Modelos (Resultados Incrementais)
+
+Proporção de Classes no Conjunto de Treinamento:
+  government: 15026 (43.00%)
+  academic: 11674 (33.41%)
+  private: 8242 (23.59%)
+Total de amostras de treinamento: 34942
+
+
+
+==================================================
+Modelo: Keras MLP (TF-IDF) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-03 12:57:58.771825
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.3, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'svd__n_components': 600, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6493
+Média F1-Score (Validação Cruzada - weighted): 0.6540
+Acurácia no Conjunto de Teste: 0.6533
+F1-Score (weighted) no Conjunto de Teste: 0.6564
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.64      0.65      2919
+  government       0.74      0.68      0.71      3756
+     private       0.52      0.63      0.57      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.66      0.65      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1858  528  533]
+ [ 527 2543  686]
+ [ 372  383 1306]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (TF-IDF) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-03 13:32:30.637338
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.3, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 128, 'svd__n_components': 600, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6525
+Média F1-Score (Validação Cruzada - weighted): 0.6567
+Acurácia no Conjunto de Teste: 0.6508
+F1-Score (weighted) no Conjunto de Teste: 0.6547
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.65      0.66      2919
+  government       0.75      0.66      0.70      3756
+     private       0.51      0.64      0.57      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.67      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1894  475  550]
+ [ 559 2462  735]
+ [ 374  358 1329]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (TF-IDF) - Combinação de Parâmetros 3
+Data e Hora: 2025-11-03 14:06:00.542122
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.3, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 256, 'svd__n_components': 600, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6500
+Média F1-Score (Validação Cruzada - weighted): 0.6546
+Acurácia no Conjunto de Teste: 0.6538
+F1-Score (weighted) no Conjunto de Teste: 0.6580
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.69      0.62      0.66      2919
+  government       0.74      0.67      0.70      3756
+     private       0.51      0.67      0.58      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.67      0.65      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1818  496  605]
+ [ 497 2510  749]
+ [ 313  364 1384]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (TF-IDF) - Combinação de Parâmetros 4
+Data e Hora: 2025-11-03 14:40:02.961234
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.3, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'svd__n_components': 600, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6533
+Média F1-Score (Validação Cruzada - weighted): 0.6573
+Acurácia no Conjunto de Teste: 0.6528
+F1-Score (weighted) no Conjunto de Teste: 0.6573
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.70      0.60      0.65      2919
+  government       0.75      0.67      0.71      3756
+     private       0.50      0.69      0.58      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.65      0.66      0.64      8736
+weighted avg       0.67      0.65      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1749  514  656]
+ [ 442 2522  792]
+ [ 295  334 1432]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Keras MLP (TF-IDF) salva em src/models\best_keras_mlp_tf-idf_model.pkl
+Melhores Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.3, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'svd__n_components': 600, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Melhor F1-Score (Validação Cruzada - weighted): 0.6573
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-03 15:15:33.704657
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6409
+Média F1-Score (Validação Cruzada - weighted): 0.6432
+Acurácia no Conjunto de Teste: 0.6453
+F1-Score (weighted) no Conjunto de Teste: 0.6481
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.63      0.67      0.65      2919
+  government       0.75      0.63      0.68      3756
+     private       0.53      0.64      0.58      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.66      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1956  469  494]
+ [ 718 2364  674]
+ [ 416  328 1317]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-03 15:29:41.523282
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6043
+Média F1-Score (Validação Cruzada - weighted): 0.6076
+Acurácia no Conjunto de Teste: 0.6162
+F1-Score (weighted) no Conjunto de Teste: 0.6171
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.63      0.56      0.59      2919
+  government       0.67      0.67      0.67      3756
+     private       0.51      0.61      0.56      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.61      0.61      8736
+weighted avg       0.62      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1630  775  514]
+ [ 586 2498  672]
+ [ 370  436 1255]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 3
+Data e Hora: 2025-11-03 16:06:10.254665
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6376
+Média F1-Score (Validação Cruzada - weighted): 0.6407
+Acurácia no Conjunto de Teste: 0.6473
+F1-Score (weighted) no Conjunto de Teste: 0.6503
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.62      0.64      2919
+  government       0.74      0.65      0.69      3756
+     private       0.52      0.67      0.59      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.66      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1819  528  572]
+ [ 611 2454  691]
+ [ 326  353 1382]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 4
+Data e Hora: 2025-11-03 16:21:34.133247
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6029
+Média F1-Score (Validação Cruzada - weighted): 0.6059
+Acurácia no Conjunto de Teste: 0.6122
+F1-Score (weighted) no Conjunto de Teste: 0.6137
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.63      0.55      0.59      2919
+  government       0.68      0.66      0.67      3756
+     private       0.50      0.62      0.55      2061
+
+    accuracy                           0.61      8736
+   macro avg       0.60      0.61      0.60      8736
+weighted avg       0.62      0.61      0.61      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1615  731  573]
+ [ 607 2461  688]
+ [ 354  435 1272]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 5
+Data e Hora: 2025-11-03 16:55:34.542922
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6369
+Média F1-Score (Validação Cruzada - weighted): 0.6401
+Acurácia no Conjunto de Teste: 0.6497
+F1-Score (weighted) no Conjunto de Teste: 0.6517
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.65      0.65      0.65      2919
+  government       0.72      0.67      0.70      3756
+     private       0.54      0.62      0.58      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.66      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1886  547  486]
+ [ 657 2508  591]
+ [ 373  406 1282]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 6
+Data e Hora: 2025-11-03 17:08:25.515728
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.5993
+Média F1-Score (Validação Cruzada - weighted): 0.6021
+Acurácia no Conjunto de Teste: 0.6038
+F1-Score (weighted) no Conjunto de Teste: 0.6065
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.59      0.61      0.60      2919
+  government       0.70      0.59      0.64      3756
+     private       0.50      0.61      0.55      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.60      0.61      0.60      8736
+weighted avg       0.62      0.60      0.61      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1790  587  542]
+ [ 800 2233  723]
+ [ 423  386 1252]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 7
+Data e Hora: 2025-11-03 17:45:03.967975
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6365
+Média F1-Score (Validação Cruzada - weighted): 0.6395
+Acurácia no Conjunto de Teste: 0.6387
+F1-Score (weighted) no Conjunto de Teste: 0.6416
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.59      0.63      2919
+  government       0.72      0.66      0.69      3756
+     private       0.51      0.67      0.58      2061
+
+    accuracy                           0.64      8736
+   macro avg       0.63      0.64      0.63      8736
+weighted avg       0.65      0.64      0.64      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1708  598  613]
+ [ 533 2487  736]
+ [ 283  393 1385]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 8
+Data e Hora: 2025-11-03 18:00:25.893032
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6082
+Média F1-Score (Validação Cruzada - weighted): 0.6107
+Acurácia no Conjunto de Teste: 0.6012
+F1-Score (weighted) no Conjunto de Teste: 0.6028
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.63      0.53      0.57      2919
+  government       0.67      0.64      0.65      3756
+     private       0.49      0.64      0.55      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.60      0.59      8736
+weighted avg       0.61      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1540  740  639]
+ [ 603 2399  754]
+ [ 304  444 1313]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 9
+Data e Hora: 2025-11-03 18:34:47.501117
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6332
+Média F1-Score (Validação Cruzada - weighted): 0.6370
+Acurácia no Conjunto de Teste: 0.6569
+F1-Score (weighted) no Conjunto de Teste: 0.6570
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.69      0.62      0.65      2919
+  government       0.69      0.72      0.70      3756
+     private       0.57      0.61      0.58      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1800  690  429]
+ [ 534 2690  532]
+ [ 291  521 1249]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 10
+Data e Hora: 2025-11-03 18:48:45.208130
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6072
+Média F1-Score (Validação Cruzada - weighted): 0.6100
+Acurácia no Conjunto de Teste: 0.6131
+F1-Score (weighted) no Conjunto de Teste: 0.6152
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.61      0.59      0.60      2919
+  government       0.69      0.63      0.66      3756
+     private       0.51      0.62      0.56      2061
+
+    accuracy                           0.61      8736
+   macro avg       0.60      0.61      0.61      8736
+weighted avg       0.62      0.61      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1711  665  543]
+ [ 711 2373  672]
+ [ 388  401 1272]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 11
+Data e Hora: 2025-11-03 19:24:35.390184
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6377
+Média F1-Score (Validação Cruzada - weighted): 0.6404
+Acurácia no Conjunto de Teste: 0.6470
+F1-Score (weighted) no Conjunto de Teste: 0.6493
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.62      0.64      2919
+  government       0.72      0.66      0.69      3756
+     private       0.53      0.66      0.59      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.65      0.64      8736
+weighted avg       0.66      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1815  571  533]
+ [ 618 2486  652]
+ [ 320  390 1351]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 12
+Data e Hora: 2025-11-03 19:40:45.818938
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6093
+Média F1-Score (Validação Cruzada - weighted): 0.6125
+Acurácia no Conjunto de Teste: 0.6155
+F1-Score (weighted) no Conjunto de Teste: 0.6190
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.61      0.62      0.61      2919
+  government       0.73      0.59      0.65      3756
+     private       0.50      0.66      0.56      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.62      0.61      8736
+weighted avg       0.63      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1801  508  610]
+ [ 765 2222  769]
+ [ 385  322 1354]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 13
+Data e Hora: 2025-11-03 20:22:34.113608
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6379
+Média F1-Score (Validação Cruzada - weighted): 0.6405
+Acurácia no Conjunto de Teste: 0.6439
+F1-Score (weighted) no Conjunto de Teste: 0.6459
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.61      0.64      2919
+  government       0.71      0.67      0.69      3756
+     private       0.53      0.64      0.58      2061
+
+    accuracy                           0.64      8736
+   macro avg       0.63      0.64      0.63      8736
+weighted avg       0.65      0.64      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1786  628  505]
+ [ 564 2526  666]
+ [ 342  406 1313]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 14
+Data e Hora: 2025-11-03 20:35:54.018908
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6021
+Média F1-Score (Validação Cruzada - weighted): 0.6048
+Acurácia no Conjunto de Teste: 0.6173
+F1-Score (weighted) no Conjunto de Teste: 0.6189
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.64      0.56      0.59      2919
+  government       0.68      0.65      0.67      3756
+     private       0.51      0.63      0.56      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.62      0.61      8736
+weighted avg       0.63      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1625  714  580]
+ [ 599 2460  697]
+ [ 325  428 1308]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 15
+Data e Hora: 2025-11-03 21:12:47.490968
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6343
+Média F1-Score (Validação Cruzada - weighted): 0.6368
+Acurácia no Conjunto de Teste: 0.6369
+F1-Score (weighted) no Conjunto de Teste: 0.6385
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.57      0.62      2919
+  government       0.70      0.68      0.69      3756
+     private       0.52      0.65      0.58      2061
+
+    accuracy                           0.64      8736
+   macro avg       0.63      0.63      0.63      8736
+weighted avg       0.65      0.64      0.64      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1677  686  556]
+ [ 526 2543  687]
+ [ 292  425 1344]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Keras MLP (Word2Vec) - Combinação de Parâmetros 16
+Data e Hora: 2025-11-03 21:28:30.197349
+Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 200, 'clf__lr': 0.001, 'clf__units': 128, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6077
+Média F1-Score (Validação Cruzada - weighted): 0.6104
+Acurácia no Conjunto de Teste: 0.6169
+F1-Score (weighted) no Conjunto de Teste: 0.6201
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.64      0.57      0.60      2919
+  government       0.71      0.63      0.67      3756
+     private       0.49      0.66      0.56      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.62      0.61      8736
+weighted avg       0.63      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1660  611  648]
+ [ 608 2374  774]
+ [ 331  375 1355]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Keras MLP (Word2Vec) salva em src/models\best_keras_mlp_word2vec_model.pkl
+Melhores Parâmetros: {'clf__batch_size': 64, 'clf__dropout': 0.5, 'clf__epochs': 150, 'clf__lr': 0.001, 'clf__units': 256, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Melhor F1-Score (Validação Cruzada - weighted): 0.6432
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (TF-IDF) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-03 22:25:36.790911
+Parâmetros: {'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6497
+Média F1-Score (Validação Cruzada - weighted): 0.6544
+Acurácia no Conjunto de Teste: 0.6544
+F1-Score (weighted) no Conjunto de Teste: 0.6600
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.70      0.64      0.67      2919
+  government       0.78      0.62      0.69      3756
+     private       0.49      0.74      0.59      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.66      0.67      0.65      8736
+weighted avg       0.69      0.65      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1881  391  647]
+ [ 527 2321  908]
+ [ 298  248 1515]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (TF-IDF) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-03 23:08:23.772939
+Parâmetros: {'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 150, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6471
+Média F1-Score (Validação Cruzada - weighted): 0.6519
+Acurácia no Conjunto de Teste: 0.6544
+F1-Score (weighted) no Conjunto de Teste: 0.6597
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.69      0.64      0.67      2919
+  government       0.78      0.62      0.69      3756
+     private       0.50      0.74      0.59      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.66      0.67      0.65      8736
+weighted avg       0.68      0.65      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1868  410  641]
+ [ 528 2330  898]
+ [ 297  245 1519]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Random Forest (TF-IDF) salva em src/models\best_random_forest_tf-idf_model.pkl
+Melhores Parâmetros: {'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Melhor F1-Score (Validação Cruzada - weighted): 0.6544
+
+
+==================================================
+
+
+==================================================
+Modelo: DummyClassifier (TF-IDF) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-03 23:09:52.136182
+Parâmetros: {'tfidf__max_df': 1.0, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.4300
+Média F1-Score (Validação Cruzada - weighted): 0.2586
+Acurácia no Conjunto de Teste: 0.4299
+F1-Score (weighted) no Conjunto de Teste: 0.2585
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.00      0.00      0.00      2919
+  government       0.43      1.00      0.60      3756
+     private       0.00      0.00      0.00      2061
+
+    accuracy                           0.43      8736
+   macro avg       0.14      0.33      0.20      8736
+weighted avg       0.18      0.43      0.26      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[   0 2919    0]
+ [   0 3756    0]
+ [   0 2061    0]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para DummyClassifier (TF-IDF) salva em src/models\best_dummyclassifier_tf-idf_model.pkl
+Melhores Parâmetros: {'tfidf__max_df': 1.0, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Melhor F1-Score (Validação Cruzada - weighted): 0.2586
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-03 23:42:26.991000
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6583
+Média F1-Score (Validação Cruzada - weighted): 0.6571
+Acurácia no Conjunto de Teste: 0.6645
+F1-Score (weighted) no Conjunto de Teste: 0.6640
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.65      0.66      2919
+  government       0.70      0.73      0.71      3756
+     private       0.58      0.58      0.58      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1886  683  350]
+ [ 517 2729  510]
+ [ 373  498 1190]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-04 00:37:41.130520
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6654
+Média F1-Score (Validação Cruzada - weighted): 0.6643
+Acurácia no Conjunto de Teste: 0.6654
+F1-Score (weighted) no Conjunto de Teste: 0.6648
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.64      0.66      2919
+  government       0.69      0.73      0.71      3756
+     private       0.59      0.58      0.58      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.67      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1879  700  340]
+ [ 517 2736  503]
+ [ 360  503 1198]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 3
+Data e Hora: 2025-11-04 01:13:16.605739
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6537
+Média F1-Score (Validação Cruzada - weighted): 0.6524
+Acurácia no Conjunto de Teste: 0.6581
+F1-Score (weighted) no Conjunto de Teste: 0.6572
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.64      0.65      2919
+  government       0.69      0.73      0.71      3756
+     private       0.58      0.56      0.57      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.64      0.64      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1859  722  338]
+ [ 539 2726  491]
+ [ 393  504 1164]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 4
+Data e Hora: 2025-11-04 02:11:29.125278
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6608
+Média F1-Score (Validação Cruzada - weighted): 0.6592
+Acurácia no Conjunto de Teste: 0.6663
+F1-Score (weighted) no Conjunto de Teste: 0.6654
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.64      0.66      2919
+  government       0.69      0.73      0.71      3756
+     private       0.60      0.58      0.59      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1864  731  324]
+ [ 535 2753  468]
+ [ 366  491 1204]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 5
+Data e Hora: 2025-11-04 02:38:42.300202
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6567
+Média F1-Score (Validação Cruzada - weighted): 0.6555
+Acurácia no Conjunto de Teste: 0.6560
+F1-Score (weighted) no Conjunto de Teste: 0.6555
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.63      0.65      2919
+  government       0.69      0.72      0.70      3756
+     private       0.57      0.57      0.57      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.64      0.64      0.64      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1839  716  364]
+ [ 529 2708  519]
+ [ 371  506 1184]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 6
+Data e Hora: 2025-11-04 03:28:21.657838
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6650
+Média F1-Score (Validação Cruzada - weighted): 0.6639
+Acurácia no Conjunto de Teste: 0.6736
+F1-Score (weighted) no Conjunto de Teste: 0.6729
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.69      0.66      0.67      2919
+  government       0.71      0.74      0.72      3756
+     private       0.59      0.58      0.58      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.66      0.66      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1923  656  340]
+ [ 500 2775  481]
+ [ 376  498 1187]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 7
+Data e Hora: 2025-11-04 03:58:27.287830
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6528
+Média F1-Score (Validação Cruzada - weighted): 0.6512
+Acurácia no Conjunto de Teste: 0.6535
+F1-Score (weighted) no Conjunto de Teste: 0.6525
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.62      0.64      2919
+  government       0.69      0.73      0.71      3756
+     private       0.58      0.57      0.57      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.64      0.64      8736
+weighted avg       0.65      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1817  747  355]
+ [ 546 2727  483]
+ [ 401  495 1165]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 8
+Data e Hora: 2025-11-04 04:51:07.715631
+Parâmetros: {'clf__min_samples_leaf': 3, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6617
+Média F1-Score (Validação Cruzada - weighted): 0.6600
+Acurácia no Conjunto de Teste: 0.6674
+F1-Score (weighted) no Conjunto de Teste: 0.6663
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.64      0.66      2919
+  government       0.70      0.74      0.72      3756
+     private       0.59      0.58      0.58      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1863  711  345]
+ [ 510 2780  466]
+ [ 382  492 1187]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 9
+Data e Hora: 2025-11-04 05:22:51.996777
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6549
+Média F1-Score (Validação Cruzada - weighted): 0.6556
+Acurácia no Conjunto de Teste: 0.6590
+F1-Score (weighted) no Conjunto de Teste: 0.6604
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.65      0.66      2919
+  government       0.72      0.69      0.70      3756
+     private       0.55      0.62      0.58      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1895  604  420]
+ [ 552 2594  610]
+ [ 367  426 1268]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 10
+Data e Hora: 2025-11-04 06:17:16.916186
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6648
+Média F1-Score (Validação Cruzada - weighted): 0.6654
+Acurácia no Conjunto de Teste: 0.6749
+F1-Score (weighted) no Conjunto de Teste: 0.6757
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.66      0.67      2919
+  government       0.73      0.72      0.72      3756
+     private       0.58      0.62      0.60      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.67      0.66      8736
+weighted avg       0.68      0.67      0.68      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1920  594  405]
+ [ 529 2690  537]
+ [ 356  419 1286]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 11
+Data e Hora: 2025-11-04 06:51:40.202538
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6528
+Média F1-Score (Validação Cruzada - weighted): 0.6531
+Acurácia no Conjunto de Teste: 0.6623
+F1-Score (weighted) no Conjunto de Teste: 0.6631
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.65      0.66      2919
+  government       0.71      0.70      0.71      3756
+     private       0.57      0.61      0.59      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1895  635  389]
+ [ 558 2630  568]
+ [ 384  416 1261]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 12
+Data e Hora: 2025-11-04 07:48:16.409036
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6606
+Média F1-Score (Validação Cruzada - weighted): 0.6606
+Acurácia no Conjunto de Teste: 0.6621
+F1-Score (weighted) no Conjunto de Teste: 0.6625
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.64      0.65      2919
+  government       0.71      0.71      0.71      3756
+     private       0.58      0.61      0.59      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1879  649  391]
+ [ 581 2654  521]
+ [ 378  432 1251]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 13
+Data e Hora: 2025-11-04 08:14:23.249939
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6558
+Média F1-Score (Validação Cruzada - weighted): 0.6566
+Acurácia no Conjunto de Teste: 0.6588
+F1-Score (weighted) no Conjunto de Teste: 0.6599
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.65      0.66      2919
+  government       0.72      0.70      0.71      3756
+     private       0.55      0.60      0.58      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1904  602  413]
+ [ 558 2614  584]
+ [ 407  417 1237]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 14
+Data e Hora: 2025-11-04 09:03:04.167517
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6635
+Média F1-Score (Validação Cruzada - weighted): 0.6641
+Acurácia no Conjunto de Teste: 0.6666
+F1-Score (weighted) no Conjunto de Teste: 0.6677
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.65      0.66      2919
+  government       0.72      0.70      0.71      3756
+     private       0.57      0.63      0.60      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.66      0.66      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1911  610  398]
+ [ 563 2617  576]
+ [ 367  399 1295]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 15
+Data e Hora: 2025-11-04 09:32:07.425937
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6506
+Média F1-Score (Validação Cruzada - weighted): 0.6510
+Acurácia no Conjunto de Teste: 0.6598
+F1-Score (weighted) no Conjunto de Teste: 0.6607
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.65      0.66      2919
+  government       0.71      0.70      0.71      3756
+     private       0.56      0.60      0.58      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1888  632  399]
+ [ 543 2630  583]
+ [ 382  433 1246]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Random Forest (Word2Vec) - Combinação de Parâmetros 16
+Data e Hora: 2025-11-04 10:23:52.909238
+Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 150, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6606
+Média F1-Score (Validação Cruzada - weighted): 0.6606
+Acurácia no Conjunto de Teste: 0.6652
+F1-Score (weighted) no Conjunto de Teste: 0.6654
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.65      0.66      2919
+  government       0.71      0.71      0.71      3756
+     private       0.58      0.61      0.59      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1890  653  376]
+ [ 571 2673  512]
+ [ 382  431 1248]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Random Forest (Word2Vec) salva em src/models\best_random_forest_word2vec_model.pkl
+Melhores Parâmetros: {'clf__min_samples_leaf': 5, 'clf__n_estimators': 200, 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Melhor F1-Score (Validação Cruzada - weighted): 0.6654
+
+
+==================================================
+
+
+==================================================
+Modelo: DummyClassifier (Word2Vec) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-04 10:34:29.277757
+Parâmetros: {'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.4300
+Média F1-Score (Validação Cruzada - weighted): 0.2586
+Acurácia no Conjunto de Teste: 0.4299
+F1-Score (weighted) no Conjunto de Teste: 0.2585
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.00      0.00      0.00      2919
+  government       0.43      1.00      0.60      3756
+     private       0.00      0.00      0.00      2061
+
+    accuracy                           0.43      8736
+   macro avg       0.14      0.33      0.20      8736
+weighted avg       0.18      0.43      0.26      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[   0 2919    0]
+ [   0 3756    0]
+ [   0 2061    0]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: DummyClassifier (Word2Vec) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-04 10:47:25.799534
+Parâmetros: {'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.4300
+Média F1-Score (Validação Cruzada - weighted): 0.2586
+Acurácia no Conjunto de Teste: 0.4299
+F1-Score (weighted) no Conjunto de Teste: 0.2585
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.00      0.00      0.00      2919
+  government       0.43      1.00      0.60      3756
+     private       0.00      0.00      0.00      2061
+
+    accuracy                           0.43      8736
+   macro avg       0.14      0.33      0.20      8736
+weighted avg       0.18      0.43      0.26      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[   0 2919    0]
+ [   0 3756    0]
+ [   0 2061    0]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para DummyClassifier (Word2Vec) salva em src/models\best_dummyclassifier_word2vec_model.pkl
+Melhores Parâmetros: {'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Melhor F1-Score (Validação Cruzada - weighted): 0.2586
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-04 10:50:40.295921
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l1', 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6699
+Média F1-Score (Validação Cruzada - weighted): 0.6694
+Acurácia no Conjunto de Teste: 0.6677
+F1-Score (weighted) no Conjunto de Teste: 0.6671
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.67      0.66      2919
+  government       0.72      0.73      0.73      3756
+     private       0.57      0.55      0.56      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1942  573  404]
+ [ 563 2748  445]
+ [ 419  499 1143]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-04 10:53:20.841665
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l1', 'tfidf__max_df': 0.85, 'tfidf__min_df': 5, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6607
+Média F1-Score (Validação Cruzada - weighted): 0.6607
+Acurácia no Conjunto de Teste: 0.6568
+F1-Score (weighted) no Conjunto de Teste: 0.6569
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.65      0.65      0.65      2919
+  government       0.72      0.72      0.72      3756
+     private       0.55      0.55      0.55      2061
+
+    accuracy                           0.66      8736
+   macro avg       0.64      0.64      0.64      8736
+weighted avg       0.66      0.66      0.66      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1908  584  427]
+ [ 568 2689  499]
+ [ 438  482 1141]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 3
+Data e Hora: 2025-11-04 10:56:10.857195
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.7013
+Média F1-Score (Validação Cruzada - weighted): 0.7012
+Acurácia no Conjunto de Teste: 0.7012
+F1-Score (weighted) no Conjunto de Teste: 0.7013
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.70      0.69      0.70      2919
+  government       0.75      0.75      0.75      3756
+     private       0.62      0.62      0.62      2061
+
+    accuracy                           0.70      8736
+   macro avg       0.69      0.69      0.69      8736
+weighted avg       0.70      0.70      0.70      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[2022  525  372]
+ [ 507 2819  430]
+ [ 358  418 1285]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 4
+Data e Hora: 2025-11-04 10:58:18.097014
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'tfidf__max_df': 0.85, 'tfidf__min_df': 5, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6790
+Média F1-Score (Validação Cruzada - weighted): 0.6794
+Acurácia no Conjunto de Teste: 0.6742
+F1-Score (weighted) no Conjunto de Teste: 0.6749
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.68      0.66      0.67      2919
+  government       0.74      0.73      0.73      3756
+     private       0.56      0.59      0.58      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.66      0.66      0.66      8736
+weighted avg       0.68      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1941  533  445]
+ [ 530 2730  496]
+ [ 401  441 1219]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 5
+Data e Hora: 2025-11-04 11:01:34.175974
+Parâmetros: {'clf__C': 100, 'clf__penalty': 'l1', 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6670
+Média F1-Score (Validação Cruzada - weighted): 0.6663
+Acurácia no Conjunto de Teste: 0.6680
+F1-Score (weighted) no Conjunto de Teste: 0.6674
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.66      0.66      0.66      2919
+  government       0.72      0.73      0.73      3756
+     private       0.57      0.55      0.56      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1940  574  405]
+ [ 558 2754  444]
+ [ 425  494 1142]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 6
+Data e Hora: 2025-11-04 11:04:16.976282
+Parâmetros: {'clf__C': 100, 'clf__penalty': 'l1', 'tfidf__max_df': 0.85, 'tfidf__min_df': 5, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6562
+Média F1-Score (Validação Cruzada - weighted): 0.6559
+Acurácia no Conjunto de Teste: 0.6519
+F1-Score (weighted) no Conjunto de Teste: 0.6520
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.65      0.65      0.65      2919
+  government       0.71      0.71      0.71      3756
+     private       0.54      0.55      0.54      2061
+
+    accuracy                           0.65      8736
+   macro avg       0.64      0.64      0.64      8736
+weighted avg       0.65      0.65      0.65      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1895  594  430]
+ [ 561 2672  523]
+ [ 445  488 1128]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 7
+Data e Hora: 2025-11-04 11:07:26.477393
+Parâmetros: {'clf__C': 100, 'clf__penalty': 'l2', 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6990
+Média F1-Score (Validação Cruzada - weighted): 0.6985
+Acurácia no Conjunto de Teste: 0.6967
+F1-Score (weighted) no Conjunto de Teste: 0.6963
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.70      0.69      0.69      2919
+  government       0.74      0.75      0.75      3756
+     private       0.61      0.60      0.61      2061
+
+    accuracy                           0.70      8736
+   macro avg       0.68      0.68      0.68      8736
+weighted avg       0.70      0.70      0.70      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[2013  539  367]
+ [ 508 2832  416]
+ [ 375  445 1241]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (TF-IDF) - Combinação de Parâmetros 8
+Data e Hora: 2025-11-04 11:09:54.730343
+Parâmetros: {'clf__C': 100, 'clf__penalty': 'l2', 'tfidf__max_df': 0.85, 'tfidf__min_df': 5, 'tfidf__ngram_range': (1, 2)}
+Média Acurácia (Validação Cruzada): 0.6724
+Média F1-Score (Validação Cruzada - weighted): 0.6723
+Acurácia no Conjunto de Teste: 0.6676
+F1-Score (weighted) no Conjunto de Teste: 0.6678
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.67      0.66      0.66      2919
+  government       0.73      0.73      0.73      3756
+     private       0.56      0.58      0.57      2061
+
+    accuracy                           0.67      8736
+   macro avg       0.65      0.65      0.65      8736
+weighted avg       0.67      0.67      0.67      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1918  566  435]
+ [ 543 2726  487]
+ [ 406  467 1188]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Logistic Regression (TF-IDF) salva em src/models\best_logistic_regression_tf-idf_model.pkl
+Melhores Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'tfidf__max_df': 0.85, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}
+Melhor F1-Score (Validação Cruzada - weighted): 0.7012
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 1
+Data e Hora: 2025-11-04 11:26:24.145866
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6047
+Média F1-Score (Validação Cruzada - weighted): 0.6063
+Acurácia no Conjunto de Teste: 0.5982
+F1-Score (weighted) no Conjunto de Teste: 0.6002
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.59      0.58      0.59      2919
+  government       0.67      0.63      0.65      3756
+     private       0.49      0.58      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.59      0.59      8736
+weighted avg       0.60      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1688  708  523]
+ [ 716 2348  692]
+ [ 437  434 1190]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 2
+Data e Hora: 2025-11-04 12:02:45.954130
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6176
+Média F1-Score (Validação Cruzada - weighted): 0.6189
+Acurácia no Conjunto de Teste: 0.6174
+F1-Score (weighted) no Conjunto de Teste: 0.6193
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.62      0.60      0.61      2919
+  government       0.69      0.64      0.66      3756
+     private       0.51      0.59      0.55      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.61      0.61      8736
+weighted avg       0.62      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1758  658  503]
+ [ 692 2410  654]
+ [ 406  429 1226]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 3
+Data e Hora: 2025-11-04 12:24:03.823721
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.5998
+Média F1-Score (Validação Cruzada - weighted): 0.6013
+Acurácia no Conjunto de Teste: 0.5987
+F1-Score (weighted) no Conjunto de Teste: 0.6005
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.57      0.58      2919
+  government       0.67      0.64      0.65      3756
+     private       0.49      0.57      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.59      0.59      8736
+weighted avg       0.60      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1663  716  540]
+ [ 692 2387  677]
+ [ 434  447 1180]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 4
+Data e Hora: 2025-11-04 13:03:13.326478
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6115
+Média F1-Score (Validação Cruzada - weighted): 0.6126
+Acurácia no Conjunto de Teste: 0.6122
+F1-Score (weighted) no Conjunto de Teste: 0.6139
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.59      0.60      2919
+  government       0.68      0.64      0.66      3756
+     private       0.51      0.59      0.55      2061
+
+    accuracy                           0.61      8736
+   macro avg       0.60      0.61      0.60      8736
+weighted avg       0.62      0.61      0.61      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1725  675  519]
+ [ 711 2414  631]
+ [ 416  436 1209]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 5
+Data e Hora: 2025-11-04 13:17:48.896676
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6026
+Média F1-Score (Validação Cruzada - weighted): 0.6045
+Acurácia no Conjunto de Teste: 0.5931
+F1-Score (weighted) no Conjunto de Teste: 0.5957
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.59      0.57      0.58      2919
+  government       0.68      0.61      0.64      3756
+     private       0.48      0.58      0.53      2061
+
+    accuracy                           0.59      8736
+   macro avg       0.58      0.59      0.58      8736
+weighted avg       0.60      0.59      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1670  685  564]
+ [ 718 2307  731]
+ [ 448  409 1204]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 6
+Data e Hora: 2025-11-04 13:45:56.273635
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6177
+Média F1-Score (Validação Cruzada - weighted): 0.6196
+Acurácia no Conjunto de Teste: 0.6155
+F1-Score (weighted) no Conjunto de Teste: 0.6176
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.61      0.60      0.61      2919
+  government       0.69      0.64      0.67      3756
+     private       0.51      0.59      0.55      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.60      0.61      0.61      8736
+weighted avg       0.62      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1754  642  523]
+ [ 690 2408  658]
+ [ 422  424 1215]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 7
+Data e Hora: 2025-11-04 14:04:23.710504
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.5991
+Média F1-Score (Validação Cruzada - weighted): 0.6010
+Acurácia no Conjunto de Teste: 0.5942
+F1-Score (weighted) no Conjunto de Teste: 0.5966
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.56      0.58      2919
+  government       0.67      0.62      0.64      3756
+     private       0.48      0.59      0.53      2061
+
+    accuracy                           0.59      8736
+   macro avg       0.58      0.59      0.59      8736
+weighted avg       0.60      0.59      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1649  700  570]
+ [ 708 2317  731]
+ [ 414  422 1225]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 8
+Data e Hora: 2025-11-04 14:34:50.389450
+Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6122
+Média F1-Score (Validação Cruzada - weighted): 0.6137
+Acurácia no Conjunto de Teste: 0.6055
+F1-Score (weighted) no Conjunto de Teste: 0.6076
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.59      0.60      2919
+  government       0.68      0.63      0.65      3756
+     private       0.50      0.58      0.54      2061
+
+    accuracy                           0.61      8736
+   macro avg       0.59      0.60      0.60      8736
+weighted avg       0.61      0.61      0.61      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1733  657  529]
+ [ 741 2360  655]
+ [ 426  438 1197]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 9
+Data e Hora: 2025-11-04 15:01:14.490473
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6060
+Média F1-Score (Validação Cruzada - weighted): 0.6076
+Acurácia no Conjunto de Teste: 0.6010
+F1-Score (weighted) no Conjunto de Teste: 0.6033
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.58      0.59      2919
+  government       0.68      0.63      0.65      3756
+     private       0.49      0.58      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.60      0.59      8736
+weighted avg       0.61      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1682  673  564]
+ [ 695 2365  696]
+ [ 427  431 1203]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 10
+Data e Hora: 2025-11-04 15:38:02.965709
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6163
+Média F1-Score (Validação Cruzada - weighted): 0.6177
+Acurácia no Conjunto de Teste: 0.6180
+F1-Score (weighted) no Conjunto de Teste: 0.6199
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.62      0.61      0.62      2919
+  government       0.69      0.64      0.67      3756
+     private       0.51      0.58      0.54      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.61      0.61      0.61      8736
+weighted avg       0.62      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1793  635  491]
+ [ 681 2417  658]
+ [ 417  455 1189]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 11
+Data e Hora: 2025-11-04 16:09:44.759207
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6016
+Média F1-Score (Validação Cruzada - weighted): 0.6031
+Acurácia no Conjunto de Teste: 0.6012
+F1-Score (weighted) no Conjunto de Teste: 0.6030
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.57      0.59      2919
+  government       0.67      0.64      0.65      3756
+     private       0.50      0.58      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.60      0.59      8736
+weighted avg       0.61      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1673  716  530]
+ [ 686 2392  678]
+ [ 422  452 1187]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 12
+Data e Hora: 2025-11-04 16:49:20.225561
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 1, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6110
+Média F1-Score (Validação Cruzada - weighted): 0.6123
+Acurácia no Conjunto de Teste: 0.6139
+F1-Score (weighted) no Conjunto de Teste: 0.6155
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.61      0.60      0.61      2919
+  government       0.68      0.64      0.66      3756
+     private       0.51      0.58      0.54      2061
+
+    accuracy                           0.61      8736
+   macro avg       0.60      0.61      0.60      8736
+weighted avg       0.62      0.61      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1759  680  480]
+ [ 690 2412  654]
+ [ 417  452 1192]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 13
+Data e Hora: 2025-11-04 17:12:33.410804
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6078
+Média F1-Score (Validação Cruzada - weighted): 0.6098
+Acurácia no Conjunto de Teste: 0.6044
+F1-Score (weighted) no Conjunto de Teste: 0.6073
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.60      0.59      0.60      2919
+  government       0.69      0.63      0.66      3756
+     private       0.49      0.59      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.60      0.60      8736
+weighted avg       0.61      0.60      0.61      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1714  648  557]
+ [ 672 2352  732]
+ [ 450  397 1214]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 14
+Data e Hora: 2025-11-04 17:41:04.060169
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6166
+Média F1-Score (Validação Cruzada - weighted): 0.6183
+Acurácia no Conjunto de Teste: 0.6152
+F1-Score (weighted) no Conjunto de Teste: 0.6172
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.61      0.60      0.60      2919
+  government       0.69      0.64      0.67      3756
+     private       0.51      0.59      0.55      2061
+
+    accuracy                           0.62      8736
+   macro avg       0.60      0.61      0.61      8736
+weighted avg       0.62      0.62      0.62      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1744  654  521]
+ [ 696 2412  648]
+ [ 424  419 1218]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 15
+Data e Hora: 2025-11-04 18:09:45.560534
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 5}
+Média Acurácia (Validação Cruzada): 0.6012
+Média F1-Score (Validação Cruzada - weighted): 0.6030
+Acurácia no Conjunto de Teste: 0.5943
+F1-Score (weighted) no Conjunto de Teste: 0.5965
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.59      0.57      0.58      2919
+  government       0.67      0.62      0.64      3756
+     private       0.49      0.58      0.53      2061
+
+    accuracy                           0.59      8736
+   macro avg       0.58      0.59      0.59      8736
+weighted avg       0.60      0.59      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1662  709  548]
+ [ 723 2328  705]
+ [ 432  427 1202]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Modelo: Logistic Regression (Word2Vec) - Combinação de Parâmetros 16
+Data e Hora: 2025-11-04 18:41:00.973851
+Parâmetros: {'clf__C': 250, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': True, 'w2v__vector_size': 500, 'w2v__window': 30}
+Média Acurácia (Validação Cruzada): 0.6104
+Média F1-Score (Validação Cruzada - weighted): 0.6119
+Acurácia no Conjunto de Teste: 0.6015
+F1-Score (weighted) no Conjunto de Teste: 0.6037
+Relatório de Classificação no Conjunto de Teste:
+              precision    recall  f1-score   support
+
+    academic       0.59      0.59      0.59      2919
+  government       0.68      0.63      0.65      3756
+     private       0.49      0.57      0.53      2061
+
+    accuracy                           0.60      8736
+   macro avg       0.59      0.60      0.59      8736
+weighted avg       0.61      0.60      0.60      8736
+
+Matriz de Confusão no Conjunto de Teste:
+[[1714  665  540]
+ [ 729 2365  662]
+ [ 443  442 1176]]
+Classes: ['academic', 'government', 'private']
+
+
+==================================================
+
+
+==================================================
+Melhor Arquitetura para Logistic Regression (Word2Vec) salva em src/models\best_logistic_regression_word2vec_model.pkl
+Melhores Parâmetros: {'clf__C': 25, 'clf__penalty': 'l2', 'w2v__min_count': 5, 'w2v__sg': 1, 'w2v__use_tfidf_weighting': False, 'w2v__vector_size': 500, 'w2v__window': 30}
+Melhor F1-Score (Validação Cruzada - weighted): 0.6196
+
+
+==================================================
