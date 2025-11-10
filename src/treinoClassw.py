@@ -535,17 +535,17 @@ parameters_dummy_w2v = {
 # Construir lista unificada de modelos a testar
 # -------------------------
 models_to_test = {
-    "Keras MLP (TF-IDF)": (pipeline_keras_tfidf, parameters_keras_tfidf),
-    "Keras MLP (Word2Vec)": (pipeline_keras_w2v, parameters_keras_w2v),
+    # "Keras MLP (TF-IDF)": (pipeline_keras_tfidf, parameters_keras_tfidf),
+    # "Keras MLP (Word2Vec)": (pipeline_keras_w2v, parameters_keras_w2v),
 
-    "Random Forest (TF-IDF)": (pipeline_rf_tfidf, parameters_rf),
-    "DummyClassifier (TF-IDF)": (pipeline_dummy_tfidf, parameters_dummy),
+    # "Random Forest (TF-IDF)": (pipeline_rf_tfidf, parameters_rf),
+    # "DummyClassifier (TF-IDF)": (pipeline_dummy_tfidf, parameters_dummy),
 
-    "Random Forest (Word2Vec)": (pipeline_rf_w2v, parameters_rf_w2v),
-    "DummyClassifier (Word2Vec)": (pipeline_dummy_w2v, parameters_dummy_w2v),
+    # "Random Forest (Word2Vec)": (pipeline_rf_w2v, parameters_rf_w2v),
+    # "DummyClassifier (Word2Vec)": (pipeline_dummy_w2v, parameters_dummy_w2v),
 
     "Logistic Regression (TF-IDF)": (pipeline_lr_tfidf, parameters_lr),
-    "Logistic Regression (Word2Vec)": (pipeline_lr_w2v, parameters_lr_w2v),
+    # "Logistic Regression (Word2Vec)": (pipeline_lr_w2v, parameters_lr_w2v),
 }
 
 # Limpar o arquivo de log principal anterior, se existir (opcional)

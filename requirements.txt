@@ -1,23 +1,21 @@
-# core
-pandas
-numpy
-scikit-learn
-joblib
-nltk
-unidecode
-emoji
+# Requisitos principais
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+imbalanced-learn>=0.11.0
+tensorflow>=2.15.0
+joblib>=1.3.0
 
-# transformers + HF utils
-transformers
-accelerate
-huggingface-hub
-sentencepiece
+# Visualização
+matplotlib>=3.8.0
+seaborn>=0.13.0
+eli5>=0.13.0
 
-# torch (cpu by default) - if you want GPU install per PyTorch site
-torch
+# Pré-processamento de texto
+unidecode>=1.3.6
+emoji>=2.8.0
 
-# optional / useful
-spacy
-tf-keras           # compat shim if you have Keras 3 installed (evita erro em transformers)
-imbalanced-learn   # opcional, caso volte a usar SMOTE
-matplotlib         # opcional (plots)
+# Utilitários
+pathlib
+datetime
+warnings
